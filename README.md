@@ -8,7 +8,7 @@ My personal site: who I am, where I work, and the apps and tools I've built.
 
 ## What's on it
 
-- **Experience**: Nabd Suite, Tamayoz and the Payroll Engine at RAPTORS Tech, each row expands into the details.
+- **Experience**: Nabd Suite, Tamayoz and the Payroll Engine at RAPTORS Tech, each row expands into the details. Nabd Suite has screenshots of every module, taken with demo data.
 - **Projects**: Mockation, ClipMix, CRUX, Geofenced Notes, Logo Adder, IFix, Binge Better, Content Guard and Location Reminder, with screenshots taken from the running apps.
 - **Open source**: contributions to openGym and Payroll Engine, plus mtxpg and cds-test-architect.
 - **About** and a **contact** footer with a copy-email button and a downloadable CV.

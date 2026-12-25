@@ -88,17 +88,34 @@
             <span class="plus" aria-hidden="true"></span>
           </button>
           <div class="item-body"><div class="item-inner">
+            <div class="shots shots-desk">
+              <figure><img src="assets/shots/nabd-core-1.webp" alt="Nabd Core: Integration Hub with every sync stream healthy" loading="lazy" width="1280" height="800" /><figcaption>Nabd Core</figcaption></figure>
+              <figure><img src="assets/shots/nabd-core-2.webp" alt="Nabd Core: Integration Monitor listing SuccessFactors and S/4HANA syncs" loading="lazy" width="1280" height="800" /><figcaption>Nabd Core</figcaption></figure>
+              <figure><img src="assets/shots/nabd-pay-1.webp" alt="Nabd Pay: Country packs for Egypt and the Gulf states" loading="lazy" width="1280" height="800" /><figcaption>Nabd Pay</figcaption></figure>
+              <figure><img src="assets/shots/nabd-pay-2.webp" alt="Nabd Pay: Starting a bank salary file from a ready-made template" loading="lazy" width="1280" height="800" /><figcaption>Nabd Pay</figcaption></figure>
+              <figure><img src="assets/shots/nabd-care-1.webp" alt="Nabd Care: Home page showing what is waiting on you" loading="lazy" width="1280" height="800" /><figcaption>Nabd Care</figcaption></figure>
+              <figure><img src="assets/shots/nabd-care-2.webp" alt="Nabd Care: A new joiner’s onboarding journey" loading="lazy" width="1280" height="800" /><figcaption>Nabd Care</figcaption></figure>
+              <figure><img src="assets/shots/nabd-care-3.webp" alt="Nabd Care: Service catalogue for employee requests" loading="lazy" width="1280" height="800" /><figcaption>Nabd Care</figcaption></figure>
+              <figure><img src="assets/shots/nabd-ai-1.webp" alt="Nabd AI: Assistant explaining why net pay changed between two runs, with a simulated reply" loading="lazy" width="1280" height="800" /><figcaption>Nabd AI</figcaption></figure>
+              <figure><img src="assets/shots/nabd-docs-1.webp" alt="Nabd Docs: Documentation hub home page in English" loading="lazy" width="1280" height="800" /><figcaption>Nabd Docs</figcaption></figure>
+              <figure><img src="assets/shots/nabd-docs-2.webp" alt="Nabd Docs: Documentation hub home page in Arabic, right to left" loading="lazy" width="1280" height="800" /><figcaption>Nabd Docs</figcaption></figure>
+              <figure><img src="assets/shots/nabd-ui-1.webp" alt="Nabd UI: App shell from the shared design system" loading="lazy" width="1280" height="800" /><figcaption>Nabd UI</figcaption></figure>
+            </div>
             <div class="cols">
-              <p class="lede">Nabd started as one app holding Core and Pay. When Nabd Care arrived, I helped split it into one microservice per module, so Core, Pay and Care deploy and scale on their own, now as dedicated per-customer deployments.</p>
+              <p class="lede">Nabd started as one app holding Core and Pay. When Nabd Care arrived, I helped split it into one microservice per module, so Core, Pay and Care deploy and scale on their own, now as dedicated per-customer deployments. AI, Docs and a shared UI package are joining them.</p>
               <ul class="facts">
                 <li><b>Payroll run.</b> A 2,000-employee run took 80 minutes and timed out. Cut statements per employee from 46 to 17 and moved cohort runs to crash-safe background jobs.</li>
-                <li><b>Payroll features.</b> Loans (disbursement, recovery, early settlement, final pay), an End-of-Service ledger, a WYSIWYG Payslip Studio, and bank salary files for CIB, HSBC, QNB and Crédit Agricole.</li>
-                <li><b>Nabd Care.</b> Notification and email engine with time-zone delivery, digests and retries; rotation-based ticket routing; surveys with PDF and Excel export; rule-based Populations on SuccessFactors attributes.</li>
+                <li><b>Nabd Pay.</b> Loans (disbursement, recovery, early settlement, final pay), an End-of-Service ledger, retro and off-cycle pay, approval chains, a WYSIWYG Payslip Studio, country packs, and bank salary files for CIB, HSBC, QNB and Crédit Agricole.</li>
+                <li><b>Nabd Core.</b> The suite's only link to the outside: syncs people, time and finance data from SuccessFactors, S/4HANA and Odoo, feeds Pay and Care, posts payroll journals, and explains every failed exchange in an Integration Monitor.</li>
+                <li><b>Nabd Care.</b> Onboarding with a pre-hire portal, probation, offboarding and clearance, assets, learning and a knowledge base. A service desk with SLAs and rotation-based routing, HR letters, business trips, surveys with PDF and Excel export, rule-based Populations, and a notification engine with time-zone delivery and digests.</li>
+                <li><b>Nabd AI.</b> <span class="tag">In development</span> An assistant inside each product, on Amazon Bedrock with a pluggable model provider. It looks things up through read-only MCP servers, as the signed-in user.</li>
+                <li><b>Nabd Docs.</b> <span class="tag">In development</span> One searchable help hub for Core, Pay and Care, in English and Arabic.</li>
+                <li><b>Nabd UI.</b> <span class="tag">In development</span> The design system bundled as one versioned React package, with 50+ documented components, accent tokens per module and tree-shakeable builds, to replace the copy each app carries.</li>
                 <li><b>Security and Arabic.</b> Authorization rebuilt on fine-grained action keys mapped to XSUAA scopes, full Arabic/RTL across UI, records and email, and an encrypted CSV export/import.</li>
-                <li><b>Testing and AI.</b> Jest and Selenium suites across the platform, and Nabd Buddy, an HR assistant on a provider-agnostic LLM layer.</li>
+                <li><b>Testing.</b> Jest, Playwright and Selenium suites across the platform.</li>
               </ul>
             </div>
-            <p class="stack">SAP CAP · Node.js · React · PostgreSQL · SAP BTP</p>
+            <p class="stack">SAP CAP · Node.js · React · PostgreSQL · SAP BTP · Amazon Bedrock · MCP</p>
           </div></div>
         </article>
 

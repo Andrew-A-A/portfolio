@@ -197,6 +197,7 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .facts li { padding-left: 18px; position: relative; }
 .facts li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; background: var(--violet); border-radius: 50%; }
 .facts b { color: var(--ink); font-weight: 600; }
+.tag { padding: 1px 8px; border: 1px solid var(--line); border-radius: 99px; color: var(--mute); font-size: var(--f-small); white-space: nowrap; }
 .stack { margin: 24px 0 0; color: var(--mute); font-size: var(--f-small); }
 .links { display: flex; gap: 20px; margin: 14px 0 0; }
 .links a { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
@@ -214,6 +215,9 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
   border-radius: clamp(14px, 1.6vw, 22px); background: var(--paper-2);
   scroll-snap-align: start; box-shadow: 0 0 0 1px var(--line);
 }
+.shots-desk figure { flex: 0 0 auto; width: clamp(270px, 46vw, 640px); margin: 0; scroll-snap-align: start; }
+.shots-desk img { display: block; width: 100%; aspect-ratio: 16 / 10; border-radius: clamp(8px, 1vw, 14px); box-shadow: none; border: 1px solid var(--line); }
+.shots-desk figcaption { margin-top: 10px; color: var(--mute); font-size: var(--f-small); }
 .shots-wide video { width: min(100%, 960px); aspect-ratio: 16 / 9; border-radius: 14px; background: var(--ink); object-fit: cover; }
 
 /* cursor-following preview */
