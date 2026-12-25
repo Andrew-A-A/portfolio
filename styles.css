@@ -200,8 +200,8 @@ button { font: inherit; color: inherit; background: none; border: 0; padding: 0;
 .tag { padding: 1px 8px; border: 1px solid var(--line); border-radius: 99px; color: var(--mute); font-size: var(--f-small); white-space: nowrap; }
 .stack { margin: 24px 0 0; color: var(--mute); font-size: var(--f-small); }
 .links { display: flex; gap: 20px; margin: 14px 0 0; }
-.links a { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.links a:hover { color: var(--violet); }
+.links a, .stack a { font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.links a:hover, .stack a:hover { color: var(--violet); }
 
 /* screenshot strip */
 .shots {
